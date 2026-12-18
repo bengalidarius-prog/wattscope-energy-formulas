@@ -1,0 +1,23 @@
+{
+  "name": "wattscope-energy-formulas",
+  "version": "2.0.0",
+  "description": "Client-side home energy, solar, HVAC, EV, battery backup & electrical formulas + 34-country electricity tariff dataset from WattScope.",
+  "type": "module",
+  "main": "formulas.mjs",
+  "homepage": "https://wattscopehq.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bengalidarius-prog/wattscope-energy-formulas.git"
+  },
+  "keywords": [
+    "electricity-bill",
+    "solar-payback",
+    "heat-pump",
+    "ev-charging",
+    "voltage-drop",
+    "kva-to-kw",
+    "electricity-prices",
+    "energy-calculator"
+  ],
+  "license": "MIT"
+}
